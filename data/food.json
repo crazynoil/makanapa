@@ -1,0 +1,102 @@
+[
+    {
+        "id": "1",
+        "name": "Nasi Goreng Spesial",
+        "price": "25k",
+        "tags": [
+            "Indonesian",
+            "Dinner"
+        ],
+        "lastPicked": null
+    },
+    {
+        "id": "2",
+        "name": "Sate Ayam Madura",
+        "price": "30k",
+        "tags": [
+            "Indonesian",
+            "Dinner"
+        ],
+        "lastPicked": null
+    },
+    {
+        "id": "3",
+        "name": "Gado Gado",
+        "price": "20k",
+        "tags": [
+            "Indonesian",
+            "Lunch"
+        ],
+        "lastPicked": null
+    },
+    {
+        "id": "4",
+        "name": "Burger King",
+        "price": "50k",
+        "tags": [
+            "Western",
+            "Fast Food"
+        ],
+        "lastPicked": null
+    },
+    {
+        "id": "5",
+        "name": "Pizza Hut",
+        "price": "100k",
+        "tags": [
+            "Western",
+            "Dinner"
+        ],
+        "lastPicked": null
+    },
+    {
+        "id": "6",
+        "name": "Salad Stop",
+        "price": "75k",
+        "tags": [
+            "Healthy",
+            "Lunch"
+        ],
+        "lastPicked": null
+    },
+    {
+        "id": "7",
+        "name": "Bakso Malang",
+        "price": "20k",
+        "tags": [
+            "Indonesian",
+            "Soup"
+        ],
+        "lastPicked": null
+    },
+    {
+        "id": "8",
+        "name": "Mie Ayam",
+        "price": "15k",
+        "tags": [
+            "Indonesian",
+            "Lunch"
+        ],
+        "lastPicked": null
+    },
+    {
+        "id": "9",
+        "name": "Padang Sederhana",
+        "price": "40k",
+        "tags": [
+            "Indonesian",
+            "Spicy"
+        ],
+        "lastPicked": null
+    },
+    {
+        "id": "10",
+        "name": "Sushi Tei",
+        "price": "150k",
+        "tags": [
+            "Japanese",
+            "Dinner"
+        ],
+        "lastPicked": null
+    }
+]
